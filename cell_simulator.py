@@ -31,7 +31,6 @@ class ManufacturingCellSimulator:
         return max(1.2, noisy)
 
     def step(self, dt):
-        # Véletlenszerű állapotátmenetek Markov-szerű valószínűségekkel
         r = random.random()
         if self.state == "RUNNING":
             if r < 0.015:
@@ -47,7 +46,6 @@ class ManufacturingCellSimulator:
             if r < 0.10:
                 self.state = "RUNNING"
 
-        # Termelés szimulációja működő állapotban
         if self.state == "RUNNING":
             self.cycle_timer += dt
             if self.cycle_timer >= self.current_target_cycle:
@@ -88,7 +86,6 @@ def run_simulation(duration_sec=120):
             sim.step(SAMPLE_INTERVAL_SEC)
             payload = sim.get_payload()
 
-            # Hibainjektálás: csomagvesztés szimulációja
             if random.random() < PACKET_LOSS_RATE:
                 dropped += 1
             else:

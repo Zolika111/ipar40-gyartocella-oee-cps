@@ -48,7 +48,6 @@ class OEECalculator:
         elif state == "ERROR":
             self.error_time_s += dt
 
-        # OEE komponensek számítása
         availability = (self.run_time_s / self.planned_time_s) if self.planned_time_s > 0 else 0.0
         performance = ((ideal_ct * total_parts) / self.run_time_s) if self.run_time_s > 0 else 0.0
         performance = min(1.0, performance)
