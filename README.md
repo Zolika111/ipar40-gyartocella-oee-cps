@@ -2,7 +2,7 @@
 
 **Szerző:** Magyar Zoltán Csongor (Neptun: GMPWO9)  
 **Tantárgy:** Ipar 4.0 technológiák (Széchenyi István Egyetem)  
-**GitHub tárhely:** https://github.com
+**GitHub tárhely:** [https://github.com](https://github.com/Zolika111/ipar40-gyartocella-oee-cps.git)
 
 ## Rendszeráttekintés
 Ez a repository egy kisméretű, diszkrét állapotú gyártócella állapotfigyelését, valós idejű OEE (Overall Equipment Effectiveness) mutatóinak számítását, valamint zárt hurkú MQTT hibaelhárítását (`RESET_FAULT`) megvalósító kiberfizikai rendszer (CPS) Python forráskódjait, automatizált tesztjeit és 600 másodperces mérési naplóit tartalmazza.
