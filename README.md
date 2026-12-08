@@ -9,8 +9,8 @@ Ez a repository egy kisméretű, diszkrét állapotú gyártócella állapotfigy
 
 ### Fájlok leírása
 * `GMPWO9_Magyar_Zoltán_Csongor_esszé.pdf` – A rendszertervezést, architektúrát, matematikai modellt és a 7 kísérlet kiértékelését bemutató mérnöki dokumentáció.
-* `cell_simulator.py` – A gyártócella állapotgépét (`RUNNING`, `IDLE`, `BLOCKED`, `ERROR`), a Gauss-eloszlású ciklusidő-zajt, a hibainjektálást (csomagvesztés, késleltetés) és a vezérlőparancsok (`sze/gmpwo9/cella01/vezerles`) végrehajtását megvalósító MQTT modul.
-* `oee_monitor.py` – Az MQTT telemetriai csatornára (`sze/gmpwo9/cella01/telemetria`) feliratkozó, a csomagvesztést és késleltetést mérő, az OEE-részmutatókat (fix és dinamikus időbélyeg-alapú `dt` módban) számító, valamint tartós hiba esetén `RESET_FAULT` parancsot visszaküldő modul.
+* `cell_simulator.py` – A gyártócella állapotgépét (`RUNNING`, `IDLE`, `BLOCKED`, `ERROR`), a Gauss-eloszlású ciklusidő-zajt, a hibainjektálást (csomagvesztés, késleltetés) és a vezérlőparancsok (`ipar40/cella01/vezerles`) végrehajtását megvalósító MQTT modul.
+* `oee_monitor.py` – Az MQTT telemetriai csatornára (`ipar40/cella01/telemetria`) feliratkozó, a csomagvesztést és késleltetést mérő, az OEE-részmutatókat (fix és dinamikus időbélyeg-alapú `dt` módban) számító, valamint tartós hiba esetén `RESET_FAULT` parancsot visszaküldő modul.
 * `test_oee.py` – 6 független egység- és integrációs tesztből álló automatizált tesztkészlet (`unittest`), amely validálja az OEE-számítást, a csomagvesztés-detektálást, a dinamikus időintegrálást és a beavatkozási logikát.
 * `plot_results.py` – A 7 darab 600 másodperces mérési CSV-állományból publikációs minőségű grafikonokat generáló kiértékelő szkript.
 * `meres_600s_*.csv` – A 7 darab 600 másodperces (10 perces, 1200 mintás) kísérleti futás mérési naplói (alapfutás, aktív MQTT-beavatkozás, 10–30% csomagvesztés fix `dt`-vel, 20% veszteség dinamikus `dt`-vel, valamint kombinált stresszteszt).
